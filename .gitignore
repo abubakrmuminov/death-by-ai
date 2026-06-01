@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Docker data (if volumes are mapped to local folders)
+pgdata/
+redis-data/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
